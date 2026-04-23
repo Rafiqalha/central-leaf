@@ -389,7 +389,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
             LineChartBarData(
               spots: _trendData,
               isCurved: true,
-              curveSmoothness: 0.35,
+              curveSmoothness: 0.36,
               color: AppColors.danger,
               barWidth: 2.5,
               isStrokeCapRound: true,
